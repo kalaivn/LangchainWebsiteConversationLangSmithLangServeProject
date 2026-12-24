@@ -1,0 +1,17 @@
+# This is a deliberately compatible LangChain 0.3 / LangServe learning stack.
+langchain==0.3.27
+langchain-core==0.3.79
+langchain-community==0.3.27
+langchain-text-splitters==0.3.9
+langchain-groq==0.3.8
+langchain-huggingface[full]==0.3.1
+langchain-chroma==0.2.5
+chromadb==1.0.15
+
+langserve[server]==0.3.3
+fastapi==0.115.14
+uvicorn[standard]==0.34.3
+streamlit==1.46.1
+requests==2.32.4
+python-dotenv==1.1.1
+beautifulsoup4==4.13.4
